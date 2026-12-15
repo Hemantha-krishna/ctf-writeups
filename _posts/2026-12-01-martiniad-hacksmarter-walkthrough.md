@@ -8,13 +8,15 @@ tags:
   - hacksmarter
   - active-directory
   - penetration-testing
-description: "Lab link: https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b/take | A full walkthrough of HackSmarter's MartiniAD (DRY.MARTINI.BARS): null session enumeration, a leaky notes share, Kerberoasting, credential reuse, and NTDS extraction all the way to domain compromise."
-image: "https://raw.githubusercontent.com/Hemantha-krishna/ctf-images/main/martiniad-hacksmarter-walkthrough/img-000-b3e6a77c.png"
+description: "Lab link: https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b | A full walkthrough of HackSmarter's MartiniAD (DRY.MARTINI.BARS): null session enumeration, a leaky notes share, Kerberoasting, credential reuse, and NTDS extraction all the way to domain compromise."
+image: "![bb1ae9af808f1552c0ebcfe4e5be674489874199a8ace8590ecf598ff8305c9e](https://raw.githubusercontent.com/Hemantha-krishna/ctf-images/main/posts/%24%7Bmdname%7D/bb1ae9af808f1552c0ebcfe4e5be674489874199a8ace8590ecf598ff8305c9e.png)"
 ---
 
 ---
 
-Lab link: <https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b/take>
+Lab link: <https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b>
+
+![bb1ae9af808f1552c0ebcfe4e5be674489874199a8ace8590ecf598ff8305c9e](https://raw.githubusercontent.com/Hemantha-krishna/ctf-images/main/posts/%24%7Bmdname%7D/bb1ae9af808f1552c0ebcfe4e5be674489874199a8ace8590ecf598ff8305c9e.png)
 
 ### Introduction
 
