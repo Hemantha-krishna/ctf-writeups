@@ -9,14 +9,15 @@ tags:
   - active-directory
   - penetration-testing
 description: "A full walkthrough of HackSmarter's MartiniAD (DRY.MARTINI.BARS): null session enumeration, a leaky notes share, Kerberoasting, credential reuse, and NTDS extraction all the way to domain compromise."
-image: "![image](https://images.coursestack.com/8da0b008-7692-4c3f-a861-b7a02a536e7b/3014cf40-69bb-48d6-a874-47084be47da8)"
+image: "![dd0f71018af01d5a467df54de30a49b9412097defef2ba884ee202618978bd6c](https://raw.githubusercontent.com/Hemantha-krishna/ctf-images/main/posts/%24%7Bmdname%7D/dd0f71018af01d5a467df54de30a49b9412097defef2ba884ee202618978bd6c.png)  
+"
 ---
 
 ---
+![dd0f71018af01d5a467df54de30a49b9412097defef2ba884ee202618978bd6c](https://raw.githubusercontent.com/Hemantha-krishna/ctf-images/main/posts/%24%7Bmdname%7D/dd0f71018af01d5a467df54de30a49b9412097defef2ba884ee202618978bd6c.png)  
 
 Lab link: <https://www.hacksmarter.org/courses/8da0b008-7692-4c3f-a861-b7a02a536e7b>
 
-![image](https://images.coursestack.com/8da0b008-7692-4c3f-a861-b7a02a536e7b/3014cf40-69bb-48d6-a874-47084be47da8)
 
 ### Introduction
 
