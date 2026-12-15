@@ -1,7 +1,7 @@
 ---
 layout: post
 title: 'MartiniAD - HackSmarter Walkthrough'
-date: 2026-12-01 15:07:00 +0000
+date: 2026-12-14 15:07:00 +0000
 categories: [cybersecurity]
 tags:
   - writeup
